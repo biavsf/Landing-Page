@@ -1,0 +1,60 @@
+.propose{
+    display: flex;
+    min-height: calc(100vh - 91px);
+}
+
+#txt-propose{
+    flex-direction: column;
+    display: flex;
+    width: 60%;
+    gap: 28px;
+    margin-top: 30px;
+}
+#txt-propose p{
+     margin-top: 20px;
+     text-align: justify;
+}
+#img-propose img {
+    height: 100%;
+    width: fit-content;
+}
+
+.h3s{
+    display: flex;
+     margin-top: 60px;
+}
+
+#h3{
+     flex-direction: column;
+      display: flex;
+     width: 50%;
+     gap: 2px;
+     margin-right: 100px;
+}
+
+#h3-1{
+ flex-direction: column;
+      display: flex;
+     width: 50%;
+     gap: 2px;
+}
+
+@media screen and (max-width:1170px) {
+    .propose {
+        min-height: 100%;
+        padding-top: 0px;
+    }
+
+    #img-propose,
+    #img-propose img {
+        display: none;
+    }
+
+    #txt-propose {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        text-align: justify;
+    }
+
+}
